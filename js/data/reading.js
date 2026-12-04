@@ -1,0 +1,28 @@
+/* Comprensión lectora (nivel N5). En q, la opción correcta es o[0]. */
+NJ.data.reading = [
+  { id: 'r1', lvl: 'N5', title: '私の一日 (Mi día)',
+    jp: '私は毎朝六時に起きます。朝ご飯はパンとコーヒーです。七時半に家を出て、電車で会社へ行きます。会社は九時から五時までです。昼ご飯は会社の近くの店で食べます。夜は家で日本語を勉強します。十一時に寝ます。',
+    r: 'Watashi wa maiasa rokuji ni okimasu. Asagohan wa pan to kōhī desu. Shichiji han ni ie o dete, densha de kaisha e ikimasu. Kaisha wa kuji kara goji made desu. Hirugohan wa kaisha no chikaku no mise de tabemasu. Yoru wa ie de Nihongo o benkyō shimasu. Jūichiji ni nemasu.',
+    es: 'Me levanto todas las mañanas a las seis. Desayuno pan y café. Salgo de casa a las siete y media y voy a la empresa en tren. Trabajo de nueve a cinco. Como en una tienda cerca de la empresa. Por la noche estudio japonés en casa. Me acuesto a las once.',
+    q: [{ q: '¿Cómo va a la empresa?', o: ['En tren', 'En autobús', 'A pie', 'En bicicleta'] },
+        { q: '¿Dónde estudia japonés?', o: ['En casa', 'En la empresa', 'En una tienda', 'En el tren'] },
+        { q: '¿A qué hora sale de casa?', o: ['A las 7:30', 'A las 6:00', 'A las 9:00', 'A las 7:00'] }] },
+  { id: 'r2', lvl: 'N5', title: '週末 (El fin de semana)',
+    jp: '先週の土曜日、友だちと京都へ行きました。新幹線で二時間ぐらいかかりました。京都には古いお寺がたくさんあります。とてもきれいでした。昼ご飯にそばを食べました。おいしかったです。日曜日は家で休みました。',
+    r: 'Senshū no doyōbi, tomodachi to Kyōto e ikimashita. Shinkansen de nijikan gurai kakarimashita. Kyōto ni wa furui o-tera ga takusan arimasu. Totemo kirei deshita. Hirugohan ni soba o tabemashita. Oishikatta desu. Nichiyōbi wa ie de yasumimashita.',
+    es: 'El sábado pasado fui a Kioto con un amigo. Tardamos unas dos horas en shinkansen. En Kioto hay muchos templos antiguos. Eran muy bonitos. Para comer tomé soba. Estaba rico. El domingo descansé en casa.',
+    q: [{ q: '¿Con quién fue a Kioto?', o: ['Con un amigo', 'Con su familia', 'Solo', 'Con su profesor'] },
+        { q: '¿Qué hizo el domingo?', o: ['Descansó en casa', 'Fue a un templo', 'Comió soba', 'Volvió en shinkansen'] }] },
+  { id: 'r3', lvl: 'N5', title: 'お知らせ (Aviso)',
+    jp: '図書館からのお知らせ：来週の月曜日は休みです。火曜日から金曜日は午前九時から午後八時まで、土曜日と日曜日は午前十時から午後五時までです。本は二週間借りることができます。',
+    r: 'Toshokan kara no oshirase: raishū no getsuyōbi wa yasumi desu. Kayōbi kara kin\'yōbi wa gozen kuji kara gogo hachiji made, doyōbi to nichiyōbi wa gozen jūji kara gogo goji made desu. Hon wa nishūkan kariru koto ga dekimasu.',
+    es: 'Aviso de la biblioteca: el próximo lunes está cerrada. De martes a viernes abre de 9:00 a 20:00, y sábados y domingos de 10:00 a 17:00. Los libros se pueden tomar prestados durante dos semanas.',
+    q: [{ q: '¿Hasta qué hora abre el sábado?', o: ['Hasta las 17:00', 'Hasta las 20:00', 'Hasta las 10:00', 'No abre'] },
+        { q: '¿Cuánto tiempo se puede tener un libro?', o: ['Dos semanas', 'Una semana', 'Dos días', 'Un mes'] }] },
+  { id: 'r4', lvl: 'N5', title: '私の家族 (Mi familia)',
+    jp: '私の家族は四人です。父と母と弟と私です。父は銀行員で、毎日とても忙しいです。母は料理が上手です。弟は高校生で、サッカーが大好きです。私たちは小さい犬を飼っています。名前はポチです。',
+    r: 'Watashi no kazoku wa yonin desu. Chichi to haha to otōto to watashi desu. Chichi wa ginkōin de, mainichi totemo isogashii desu. Haha wa ryōri ga jōzu desu. Otōto wa kōkōsei de, sakkā ga daisuki desu. Watashitachi wa chiisai inu o katte imasu. Namae wa Pochi desu.',
+    es: 'En mi familia somos cuatro: mi padre, mi madre, mi hermano menor y yo. Mi padre trabaja en un banco y está muy ocupado todos los días. Mi madre cocina bien. Mi hermano está en el bachillerato y le encanta el fútbol. Tenemos un perro pequeño. Se llama Pochi.',
+    q: [{ q: '¿A quién le gusta el fútbol?', o: ['Al hermano menor', 'Al padre', 'A la madre', 'A quien escribe'] },
+        { q: '¿Qué mascota tienen?', o: ['Un perro pequeño', 'Un gato', 'Un perro grande', 'Ninguna'] }] }
+];
