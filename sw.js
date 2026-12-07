@@ -1,6 +1,6 @@
 /* Service worker: la app funciona sin conexión tras la primera visita.
    Al cambiar archivos de la app, sube VERSION para que los móviles descarguen la nueva versión. */
-var VERSION = 'nj-v1';
+var VERSION = 'nj-v2';
 var FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'js/data/kana.js', 'js/data/kanji.js', 'js/data/vocab.js', 'js/data/grammar.js', 'js/data/slang.js',
